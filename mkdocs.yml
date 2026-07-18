@@ -1,0 +1,62 @@
+site_name: Smart Drone DJI — The Course
+site_description: A hands-on course to turn a DJI Tello into a smart, autonomous drone.
+site_author: brouhane
+repo_url: https://github.com/brouhane/Smart-drone-DJI
+repo_name: Smart-drone-DJI
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  # Bilingual site with an EN/FR switch in the header.
+  # Pages use a suffix: page.md (English, default) and page.fr.md (French).
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: fr
+          name: Français
+          build: true
+
+nav:
+  - Home: index.md
+  - "01 · Manual control": lessons/01-manual-control.md

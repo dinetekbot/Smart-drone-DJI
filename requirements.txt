@@ -1,0 +1,9 @@
+# Socle commun à toutes les étapes
+djitellopy>=2.5
+opencv-python>=4.8
+pygame>=2.5
+numpy>=1.24
+
+# Ajoutés au fil des étapes (décommenter quand on y arrive) :
+# ultralytics>=8.0          # 02 - détection d'objets (YOLO)
+# face-recognition>=1.3     # 04 - reconnaissance faciale

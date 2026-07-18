@@ -1,0 +1,12 @@
+.claude/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.pt
+*.weights
+site/
+.DS_Store
+faces/*.jpg
+faces/*.png
